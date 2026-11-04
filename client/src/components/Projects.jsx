@@ -1,14 +1,16 @@
+import { useLang } from '../i18n.js';
 import Section from './Section.jsx';
 
 // Visuel en tête de carte : la capture du projet si elle existe (champ "image" du JSON,
 // ex. "/projects/area.png" dans client/public), sinon une couverture générée.
 function ProjectVisual({ project, index }) {
+  const { t } = useLang();
   if (project.image) {
     return (
       <img
         className="project-visual"
         src={project.image}
-        alt={`Aperçu du projet ${project.name}`}
+        alt={`${t.projects.preview} ${project.name}`}
         loading="lazy"
       />
     );
@@ -33,8 +35,9 @@ function ProjectVisual({ project, index }) {
 }
 
 export default function Projects({ projects }) {
+  const { t } = useLang();
   return (
-    <Section id="projects" title="Projets">
+    <Section id="projects" title={t.nav.projects}>
       <div className="grid">
         {projects.map((p, i) => (
           <article key={p.name} className="card project">
@@ -51,8 +54,8 @@ export default function Projects({ projects }) {
               {p.stack.map((s) => <li key={s}>{s}</li>)}
             </ul>
             <div className="project-links">
-              {p.repo && <a href={p.repo} target="_blank" rel="noreferrer">Code →</a>}
-              {p.demo && <a href={p.demo} target="_blank" rel="noreferrer">Démo →</a>}
+              {p.repo && <a href={p.repo} target="_blank" rel="noreferrer">{t.projects.code}</a>}
+              {p.demo && <a href={p.demo} target="_blank" rel="noreferrer">{t.projects.demo}</a>}
             </div>
           </article>
         ))}

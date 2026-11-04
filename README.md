@@ -28,9 +28,11 @@ Mon portfolio / CV en ligne, développé en full-stack JavaScript : un front **R
 ```
 client/                 Front React (Vite)
   src/components/       Une section du CV par composant
-  public/cv.pdf         CV téléchargeable
+  src/i18n.js           Textes de l'interface en français et en anglais
+  public/cv.pdf         CV téléchargeable (cv-en.pdf pour la version anglaise)
 server/                 API Express
   data/profile.json     Contenu du CV (expériences, projets, compétences…)
+  data/profile.en.json  Le même contenu en anglais (/api/profile?lang=en)
   src/routes/           /api/profile et /api/contact
 ```
 

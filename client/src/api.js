@@ -9,12 +9,12 @@ const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 // L'API gratuite de Render s'endort après 15 min d'inactivité et met jusqu'à ~1 min à redémarrer.
 // On réessaie donc pendant ce temps au lieu d'afficher une erreur au premier échec.
-export async function fetchProfile({ timeoutMs = 90_000 } = {}) {
+export async function fetchProfile({ lang = 'fr', timeoutMs = 90_000 } = {}) {
   const deadline = Date.now() + timeoutMs;
   let lastError;
   while (Date.now() < deadline) {
     try {
-      const res = await fetch(apiUrl('/api/profile'));
+      const res = await fetch(apiUrl(`/api/profile?lang=${encodeURIComponent(lang)}`));
       if (res.ok) return await res.json();
       lastError = new Error(`HTTP ${res.status}`);
     } catch (err) {

@@ -7,18 +7,37 @@ const router = Router();
 const messagesUrl = new URL('../../data/messages.json', import.meta.url);
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+// Messages d'erreur dans la langue du site (champ "lang" envoyé par le formulaire)
+const MESSAGES = {
+  fr: {
+    tooMany: 'Trop de messages envoyés, réessayez plus tard.',
+    name: 'Nom requis',
+    email: 'E-mail invalide',
+    short: 'Message trop court (10 caractères min.)',
+    long: 'Message trop long',
+  },
+  en: {
+    tooMany: 'Too many messages sent, please try again later.',
+    name: 'Name is required',
+    email: 'Invalid email address',
+    short: 'Message too short (10 characters min.)',
+    long: 'Message too long',
+  },
+};
+const messagesFor = (lang) => MESSAGES[lang] ?? MESSAGES.fr;
+
 const limiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   limit: 5,
-  message: { error: 'Trop de messages envoyés, réessayez plus tard.' },
+  message: (req) => ({ error: messagesFor(req.body?.lang).tooMany }),
 });
 
-function validate({ name, email, message }) {
+function validate({ name, email, message }, t) {
   const errors = {};
-  if (!name || name.trim().length < 2) errors.name = 'Nom requis';
-  if (!email || !EMAIL_RE.test(email)) errors.email = 'E-mail invalide';
-  if (!message || message.trim().length < 10) errors.message = 'Message trop court (10 caractères min.)';
-  if (message && message.length > 3000) errors.message = 'Message trop long';
+  if (!name || name.trim().length < 2) errors.name = t.name;
+  if (!email || !EMAIL_RE.test(email)) errors.email = t.email;
+  if (!message || message.trim().length < 10) errors.message = t.short;
+  if (message && message.length > 3000) errors.message = t.long;
   return errors;
 }
 
@@ -80,12 +99,12 @@ async function sendMail(entry) {
 }
 
 router.post('/', limiter, async (req, res, next) => {
-  const { name = '', email = '', message = '', website = '' } = req.body ?? {};
+  const { name = '', email = '', message = '', website = '', lang } = req.body ?? {};
 
   // Honeypot anti-spam : champ invisible que seuls les bots remplissent
   if (website) return res.status(200).json({ ok: true });
 
-  const errors = validate({ name, email, message });
+  const errors = validate({ name, email, message }, messagesFor(lang));
   if (Object.keys(errors).length) return res.status(400).json({ errors });
 
   const entry = {

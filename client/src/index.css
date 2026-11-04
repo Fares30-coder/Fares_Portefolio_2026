@@ -58,6 +58,17 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
 .nav a { color: var(--muted); font-size: 0.95rem; }
 .nav a:hover { color: var(--text); text-decoration: none; }
 .burger { display: none; background: none; border: none; color: var(--text); font-size: 1.5rem; cursor: pointer; }
+/* Sélecteur de langue : à droite des liens sur ordinateur, à côté du burger sur mobile */
+.nav { margin-left: auto; }
+.nav-right { order: 3; display: flex; align-items: center; gap: 12px; margin-left: 22px; }
+.lang-switch { display: flex; gap: 6px; }
+.flag {
+  display: flex; padding: 2px; border: 2px solid transparent; border-radius: 5px;
+  background: none; cursor: pointer; opacity: 0.45; transition: opacity 0.15s, border-color 0.15s;
+}
+.flag svg { display: block; width: 26px; height: 17px; border-radius: 2px; }
+.flag:hover { opacity: 0.8; }
+.flag.active { opacity: 1; border-color: var(--accent); }
 
 /* Hero */
 .hero { padding: 110px 0 80px; }

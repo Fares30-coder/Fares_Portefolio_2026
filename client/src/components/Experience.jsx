@@ -1,8 +1,10 @@
+import { useLang } from '../i18n.js';
 import Section from './Section.jsx';
 
 export default function Experience({ experiences }) {
+  const { t } = useLang();
   return (
-    <Section id="experience" title="Expériences">
+    <Section id="experience" title={t.nav.experience}>
       <ol className="timeline">
         {experiences.map((exp) => (
           <li key={`${exp.company}-${exp.period}`}>

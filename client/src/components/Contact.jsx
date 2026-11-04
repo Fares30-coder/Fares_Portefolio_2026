@@ -1,3 +1,4 @@
+import { useLang } from '../i18n.js';
 import { useState } from 'react';
 import Section from './Section.jsx';
 import { apiUrl } from '../api.js';
@@ -5,6 +6,7 @@ import { apiUrl } from '../api.js';
 const EMPTY = { name: '', email: '', message: '', website: '' };
 
 export default function Contact({ email, links }) {
+  const { lang, t } = useLang();
   const [form, setForm] = useState(EMPTY);
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState('idle'); // idle | sending | sent | error
@@ -19,41 +21,41 @@ export default function Contact({ email, links }) {
       const res = await fetch(apiUrl('/api/contact'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
+        body: JSON.stringify({ ...form, lang }),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
-        setErrors(data.errors ?? { form: data.error ?? 'Une erreur est survenue.' });
+        setErrors(data.errors ?? { form: data.error ?? t.contact.error });
         setStatus('error');
         return;
       }
       setForm(EMPTY);
       setStatus('sent');
     } catch {
-      setErrors({ form: 'Serveur injoignable, réessayez plus tard.' });
+      setErrors({ form: t.contact.unreachable });
       setStatus('error');
     }
   }
 
   return (
-    <Section id="contact" title="Contact">
+    <Section id="contact" title={t.nav.contact}>
       <p className="lead">
-        Une mission freelance ou un poste à pourvoir ? Écrivez-moi via ce formulaire ou directement à{' '}
+        {t.contact.lead}{' '}
         <a href={`mailto:${email}`}>{email}</a>.
       </p>
       <form className="contact-form" onSubmit={handleSubmit} noValidate>
         <label>
-          Nom
+          {t.contact.name}
           <input name="name" value={form.name} onChange={update} required />
           {errors.name && <span className="error">{errors.name}</span>}
         </label>
         <label>
-          E-mail
+          {t.contact.email}
           <input name="email" type="email" value={form.email} onChange={update} required />
           {errors.email && <span className="error">{errors.email}</span>}
         </label>
         <label>
-          Message
+          {t.contact.message}
           <textarea name="message" rows="5" value={form.message} onChange={update} required />
           {errors.message && <span className="error">{errors.message}</span>}
         </label>
@@ -62,9 +64,9 @@ export default function Contact({ email, links }) {
           tabIndex="-1" autoComplete="off" aria-hidden="true"
         />
         {errors.form && <p className="error">{errors.form}</p>}
-        {status === 'sent' && <p className="success">Merci, votre message a bien été envoyé !</p>}
+        {status === 'sent' && <p className="success">{t.contact.sent}</p>}
         <button className="btn primary" type="submit" disabled={status === 'sending'}>
-          {status === 'sending' ? 'Envoi…' : 'Envoyer'}
+          {status === 'sending' ? t.contact.sending : t.contact.send}
         </button>
       </form>
       <div className="hero-actions">

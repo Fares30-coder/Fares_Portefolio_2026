@@ -1,0 +1,239 @@
+{
+  "name": "Fares Haouari",
+  "title": "Full Stack Developer · React / React Native / Node.js / Flutter",
+  "tagline": "Software engineer with a Master's-level degree from Epitech, building robust, well-tested, user-focused web and mobile applications. Available for freelance contracts and full-time roles, remote or in the Lille area.",
+  "location": "Lille, France",
+  "availability": "Available for freelance · Open to full-time roles",
+  "email": "fares.haouari@epitech.eu",
+  "links": {
+    "github": "https://github.com/Fares30-coder",
+    "linkedin": "https://www.linkedin.com/in/fares-haouari/",
+    "cv": "/cv-en.pdf"
+  },
+  "about": [
+    "I recently graduated from Epitech (Master's level, RNCP Level 7) after a path combining web and mobile development with international experience, including a year of study in the United States. I have built applications in React, React Native, Flutter and Node.js, both at a large corporation (AXA) and at a startup.",
+    "I care about quality: automated testing, CI/CD and code review. What drives me is building concrete solutions, working as a team on ambitious projects and continuing to grow technically.",
+    "Today I help companies and independents with their web and mobile projects as a freelancer, while remaining open to a full-time role where I can commit for the long term."
+  ],
+  "skills": [
+    {
+      "category": "Front-end & Mobile",
+      "items": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "React Native",
+        "Redux",
+        "Flutter",
+        "Dart",
+        "Angular",
+        "Three.js / React Three Fiber",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Back-end & APIs",
+      "items": [
+        "Node.js",
+        "Express",
+        "Fastify",
+        "REST APIs",
+        "GraphQL",
+        "PostgreSQL",
+        "Prisma",
+        "Zod",
+        "Firebase",
+        "OAuth2",
+        "Python"
+      ]
+    },
+    {
+      "category": "DevOps & Testing",
+      "items": [
+        "Docker",
+        "Docker Compose",
+        "Kubernetes",
+        "CI/CD",
+        "Azure DevOps",
+        "Cypress",
+        "Jest",
+        "SonarQube",
+        "Postman",
+        "Git",
+        "Linux"
+      ]
+    },
+    {
+      "category": "Methodologies",
+      "items": [
+        "Agile / Scrum",
+        "Code review",
+        "Automated testing",
+        "Pull requests"
+      ]
+    },
+    {
+      "category": "Languages",
+      "items": [
+        "French (native)",
+        "English (professional, TOEIC-equivalent 775)",
+        "German (B1)"
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "role": "Front-End Developer — Final-Year Internship",
+      "company": "AXA, Wasquehal, France",
+      "period": "2025",
+      "description": [
+        "Migrated Angular pages to React and built reusable components while preserving existing business logic",
+        "Delivered new features based on Product Owner requirements, improving the user experience",
+        "Wrote end-to-end tests with Cypress and unit tests with Jest, reaching 87% test coverage tracked in SonarQube",
+        "Set up and monitored CI/CD pipelines in Azure DevOps",
+        "Worked in an international Agile Scrum team: pull requests, code reviews, daily stand-ups, sprint reviews, PI Planning"
+      ],
+      "stack": [
+        "React",
+        "Angular",
+        "TypeScript",
+        "Cypress",
+        "Jest",
+        "Azure DevOps",
+        "SonarQube"
+      ]
+    },
+    {
+      "role": "Mobile Developer — Internship",
+      "company": "Bizi App (startup)",
+      "period": "2023",
+      "description": [
+        "Developed an iOS and Android mobile app in React Native from Figma mock-ups",
+        "Built UI components (event carousel, favourites system, profile data) and managed global state with Redux",
+        "Integrated GraphQL APIs connected to a Node.js back end; wrote functional tests"
+      ],
+      "stack": [
+        "React Native",
+        "Redux",
+        "GraphQL",
+        "Node.js",
+        "Figma"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Tatamap — French Grappling",
+      "context": "Personal project · 2026 · In progress",
+      "description": "Web app for Brazilian jiu-jitsu / grappling techniques in French, with orientable 3D animations of each technique.",
+      "highlights": [
+        "Interactive 3D viewer with Three.js / React Three Fiber: each technique is a sequence of poses (21 joints per fighter) interpolated into an animation",
+        "Full-stack TypeScript monorepo: React / Vite PWA and Fastify REST API with Prisma and PostgreSQL, sharing Zod schemas",
+        "Admin pose editor secured with argon2id and JWT in HttpOnly cookies; GitHub Actions CI with Vitest tests"
+      ],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Three.js",
+        "Fastify",
+        "PostgreSQL",
+        "Prisma",
+        "Docker"
+      ],
+      "repo": "https://github.com/Fares30-coder/French_Grappling",
+      "demo": "",
+      "image": ""
+    },
+    {
+      "name": "AREA",
+      "context": "Team project · Epitech Lille · 2023",
+      "description": "IFTTT / Zapier-style automation platform connecting third-party services (Google, GitHub, Gmail…).",
+      "highlights": [
+        "Service-based architecture: REST API, React web client and Flutter mobile client",
+        "Hook-based Action-REAction engine triggering actions across services automatically",
+        "OAuth2 authentication and deployment with Docker Compose"
+      ],
+      "stack": [
+        "React",
+        "Node.js",
+        "Flutter",
+        "OAuth2",
+        "Docker Compose"
+      ],
+      "repo": "",
+      "demo": "",
+      "image": ""
+    },
+    {
+      "name": "Redditech",
+      "context": "Epitech Lille · 2023",
+      "description": "Mobile Reddit client built with Flutter.",
+      "highlights": [
+        "Reddit account login via OAuth2",
+        "Personalised feed with filters (hot, new, top…) and pagination",
+        "Media display: videos, GIFs, images"
+      ],
+      "stack": [
+        "Flutter",
+        "Dart",
+        "OAuth2",
+        "REST API"
+      ],
+      "repo": "",
+      "demo": "",
+      "image": ""
+    },
+    {
+      "name": "Portfolio 2026",
+      "context": "Personal project · 2026",
+      "description": "This portfolio: React (Vite) front end and Node.js / Express API serving the résumé content and the contact form.",
+      "highlights": [],
+      "stack": [
+        "React",
+        "Vite",
+        "Node.js",
+        "Express"
+      ],
+      "repo": "https://github.com/Fares30-coder/Fares_Portefolio_2026",
+      "demo": "",
+      "image": ""
+    }
+  ],
+  "education": [
+    {
+      "degree": "Expert in Computer Science and Information Systems — Programme Grande École, Master's level (RNCP Level 7)",
+      "school": "Epitech Lille",
+      "period": "2019 — 2025"
+    },
+    {
+      "degree": "Expert in Software Engineering",
+      "school": "Epitech Paris",
+      "period": "2023 — 2024"
+    },
+    {
+      "degree": "Study Abroad Year — Computer Science, Management and Economics",
+      "school": "California State University, Long Beach",
+      "period": "2023 — 2024"
+    }
+  ],
+  "interests": [
+    "Judo (blue belt)",
+    "Football (district level)",
+    "MMA",
+    "Video games"
+  ],
+  "services": [
+    {
+      "title": "Websites & web apps",
+      "description": "From mock-up to launch: showcase sites, React applications, Node.js APIs, forms, back offices."
+    },
+    {
+      "title": "Mobile apps",
+      "description": "iOS & Android apps in Flutter or React Native, connected to your APIs and services."
+    },
+    {
+      "title": "Modernisation & quality",
+      "description": "Migration to React, automated testing (Jest, Cypress) and CI/CD so you can ship with confidence."
+    }
+  ]
+}

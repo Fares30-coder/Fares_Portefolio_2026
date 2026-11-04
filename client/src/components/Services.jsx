@@ -1,14 +1,13 @@
+import { useLang } from '../i18n.js';
 import Section from './Section.jsx';
 
 export default function Services({ services = [] }) {
+  const { t } = useLang();
   if (services.length === 0) return null;
 
   return (
-    <Section id="services" title="Freelance">
-      <p className="lead">
-        Besoin d'un développeur pour un projet ponctuel ? Je prends des missions au forfait ou en régie,
-        à Lille et à distance.
-      </p>
+    <Section id="services" title={t.nav.services}>
+      <p className="lead">{t.services.lead}</p>
       <div className="grid">
         {services.map((s, i) => (
           <article key={s.title} className="card service">
@@ -19,7 +18,7 @@ export default function Services({ services = [] }) {
         ))}
       </div>
       <div className="hero-actions">
-        <a className="btn primary" href="#contact">Parler de votre projet</a>
+        <a className="btn primary" href="#contact">{t.services.cta}</a>
       </div>
     </Section>
   );

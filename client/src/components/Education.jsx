@@ -1,8 +1,10 @@
+import { useLang } from '../i18n.js';
 import Section from './Section.jsx';
 
 export default function Education({ education }) {
+  const { t } = useLang();
   return (
-    <Section id="education" title="Formation">
+    <Section id="education" title={t.nav.education}>
       <ol className="timeline">
         {education.map((e) => (
           <li key={`${e.school}-${e.degree}`}>
