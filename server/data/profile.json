@@ -114,6 +114,22 @@
   ],
   "projects": [
     {
+      "name": "French Grappling (Tatamap)",
+      "context": "Projet personnel · 2026 · En cours de développement",
+      "description": "Site de techniques de jiu-jitsu brésilien / grappling en français, avec des animations 3D orientables des techniques.",
+      "highlights": [
+        "Viewer 3D interactif (Three.js / React Three Fiber) : vues 3D, face, profil et dessus, transitions animées entre les étapes",
+        "Éditeur de poses dans l'espace admin : squelette articulé, aperçu, annulation, superposition d'une vidéo de référence image par image",
+        "API Fastify / PostgreSQL (Prisma) sécurisée : authentification JWT en cookie, hachage Argon2, rate limiting, vérification de l'Origin",
+        "Outils d'animation en CLI : cinématique inverse, détection des interpénétrations entre les corps et captures automatiques avec Playwright",
+        "Monorepo pnpm en TypeScript (front, API, package partagé avec schémas Zod), tests Vitest et CI GitHub Actions",
+        "Pensé comme une PWA pour être utilisable hors ligne au club"
+      ],
+      "stack": ["React", "TypeScript", "Three.js", "Fastify", "PostgreSQL", "Prisma", "Docker"],
+      "repo": "https://github.com/Fares30-coder/French_Grappling",
+      "demo": ""
+    },
+    {
       "name": "AREA",
       "context": "Projet en équipe · Epitech Lille · 2023",
       "description": "Plateforme d'automatisation type IFTTT / Zapier interconnectant des services tiers (Google, GitHub, Gmail…).",
