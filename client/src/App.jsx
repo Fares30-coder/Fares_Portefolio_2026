@@ -45,7 +45,7 @@ export default function App() {
             <Experience experiences={profile.experiences} />
             <Projects projects={profile.projects} />
             <Education education={profile.education} />
-            <Contact email={profile.email} links={profile.links} />
+            <Contact email={profile.email} phone={profile.phone} links={profile.links} />
           </main>
           <footer className="footer">© {new Date().getFullYear()} {profile.name}</footer>
         </>
