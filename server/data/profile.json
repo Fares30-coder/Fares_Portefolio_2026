@@ -136,6 +136,29 @@
       "image": ""
     },
     {
+      "name": "Pigé — Quiz de culture générale",
+      "context": "Projet personnel · 2026 · En cours, avant publication sur les stores",
+      "description": "Application mobile iOS et Android de quiz de culture générale en français, avec défi du jour, séries et classement hebdomadaire.",
+      "highlights": [
+        "Application Flutter (Riverpod) : quiz chronométrés, XP et niveaux, séries de jours avec gel, objectif du jour et rappel quotidien",
+        "Back-end Supabase (auth, classement, questions servies par le serveur contre la triche), migrations SQL et fonctions côté serveur",
+        "Monétisation AdMob avec consentement RGPD et achat « sans pub » via RevenueCat ; suivi PostHog et Sentry hébergés en UE"
+      ],
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Riverpod",
+        "Supabase",
+        "PostgreSQL",
+        "AdMob",
+        "RevenueCat",
+        "Sentry"
+      ],
+      "repo": "https://github.com/Fares30-coder/App_quiz",
+      "demo": "",
+      "image": ""
+    },
+    {
       "name": "AREA",
       "context": "Projet en équipe · Epitech Lille · 2023",
       "description": "Plateforme d'automatisation type IFTTT / Zapier interconnectant des services tiers (Google, GitHub, Gmail…).",
