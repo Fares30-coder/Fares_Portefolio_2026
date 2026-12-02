@@ -145,6 +145,29 @@
       "image": ""
     },
     {
+      "name": "Pigé — General knowledge quiz",
+      "context": "Personal project · 2026 · In progress, before store release",
+      "description": "iOS and Android general knowledge quiz app in French, with a daily challenge, streaks and a weekly leaderboard.",
+      "highlights": [
+        "Flutter app (Riverpod): timed quizzes, XP and levels, daily streaks with freezes, daily goal and reminder",
+        "Supabase back end (auth, leaderboard, server-served questions to prevent cheating), SQL migrations and server-side functions",
+        "AdMob monetisation with GDPR consent and an ad-free in-app purchase via RevenueCat; EU-hosted PostHog and Sentry"
+      ],
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Riverpod",
+        "Supabase",
+        "PostgreSQL",
+        "AdMob",
+        "RevenueCat",
+        "Sentry"
+      ],
+      "repo": "https://github.com/Fares30-coder/App_quiz",
+      "demo": "",
+      "image": ""
+    },
+    {
       "name": "AREA",
       "context": "Team project · Epitech Lille · 2023",
       "description": "IFTTT / Zapier-style automation platform connecting third-party services (Google, GitHub, Gmail…).",
