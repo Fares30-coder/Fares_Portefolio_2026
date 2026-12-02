@@ -5,7 +5,7 @@ import { apiUrl } from '../api.js';
 
 const EMPTY = { name: '', email: '', message: '', website: '' };
 
-export default function Contact({ email, links }) {
+export default function Contact({ email, phone, links }) {
   const { lang, t } = useLang();
   const [form, setForm] = useState(EMPTY);
   const [errors, setErrors] = useState({});
@@ -41,7 +41,14 @@ export default function Contact({ email, links }) {
     <Section id="contact" title={t.nav.contact}>
       <p className="lead">
         {t.contact.lead}{' '}
-        <a href={`mailto:${email}`}>{email}</a>.
+        <a href={`mailto:${email}`}>{email}</a>
+        {phone && (
+          <>
+            {' '}{t.contact.phone}{' '}
+            <a href={`tel:+33${phone.replace(/\D/g, '').replace(/^(33|0)/, '')}`}>{phone}</a>
+          </>
+        )}
+        .
       </p>
       <form className="contact-form" onSubmit={handleSubmit} noValidate>
         <label>
