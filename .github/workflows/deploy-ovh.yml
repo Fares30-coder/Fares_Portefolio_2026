@@ -11,6 +11,7 @@ on:
     branches: [main]
     paths:
       - 'client/**'
+      - 'server/data/**' # le contenu est intégré au front
       - '.github/workflows/deploy-ovh.yml'
   workflow_dispatch: # bouton « Run workflow » pour lancer un déploiement à la main
 

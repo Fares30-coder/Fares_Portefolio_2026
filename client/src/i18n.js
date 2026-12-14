@@ -37,16 +37,6 @@ export const STRINGS = {
       error: 'Une erreur est survenue.',
       unreachable: 'Serveur injoignable, réessayez plus tard.',
     },
-    boot: {
-      steps: [
-        '> Connexion au serveur…',
-        '> Le serveur sort de veille, encore quelques secondes ☕',
-        '> Chargement des projets et des expériences…',
-        '> Presque prêt, merci de votre patience !',
-      ],
-      failed: '> Le serveur ne répond pas pour le moment.',
-      retry: 'Réessayer',
-    },
   },
   en: {
     meta: {
@@ -81,16 +71,6 @@ export const STRINGS = {
       sent: 'Thank you, your message has been sent!',
       error: 'Something went wrong.',
       unreachable: 'Server unreachable, please try again later.',
-    },
-    boot: {
-      steps: [
-        '> Connecting to the server…',
-        '> The server is waking up, just a few more seconds ☕',
-        '> Loading projects and experience…',
-        '> Almost ready, thanks for your patience!',
-      ],
-      failed: '> The server is not responding right now.',
-      retry: 'Try again',
     },
   },
 };
