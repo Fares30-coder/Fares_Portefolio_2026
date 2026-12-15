@@ -2,6 +2,23 @@
   "name": "Fares Haouari",
   "title": "Développeur Full-Stack · React / Node.js / Flutter",
   "tagline": "Diplômé d'Epitech (Bac+5), je conçois des applications web et mobiles robustes, testées et pensées pour l'utilisateur. Disponible dès maintenant pour vos missions freelance à Lille et à distance, et ouvert à un CDI dans les Hauts-de-France.",
+  "headline": {
+    "before": "Je construis des apps",
+    "highlight": "qui tiennent",
+    "after": " debout."
+  },
+  "intro": "Développeur full-stack diplômé d'Epitech. Je conçois des applications web et mobiles en React, Node.js et Flutter, testées et pensées pour ceux qui s'en servent.",
+  "now": [
+    "Pigé, mon app de quiz, se prépare pour l'App Store",
+    "Tatamap : le jiu-jitsu en 3D, en développement",
+    "Missions freelance web & mobile"
+  ],
+  "outside": {
+    "before": "Le tatami m'a appris à",
+    "highlight": "recommencer",
+    "after": ".",
+    "text": "Ceinture bleue de judo, du MMA, du foot en District. On chute, on se relève, on refait le mouvement jusqu'à ce qu'il soit propre. Je code un peu de la même façon."
+  },
   "location": "Lille · Hauts-de-France",
   "availability": "Disponible en freelance · Ouvert à un CDI",
   "email": "fares.haouari@epitech.eu",

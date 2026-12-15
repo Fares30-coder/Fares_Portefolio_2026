@@ -1,49 +1,31 @@
 import { useLang } from '../i18n.js';
 import Section from './Section.jsx';
 
-// Visuel en tête de carte : la capture du projet si elle existe (champ "image" du JSON,
-// ex. "/projects/area.png" dans client/public), sinon une couverture générée.
-function ProjectVisual({ project, index }) {
+function Links({ project }) {
   const { t } = useLang();
-  if (project.image) {
-    return (
-      <img
-        className="project-visual"
-        src={project.image}
-        alt={`${t.projects.preview} ${project.name}`}
-        loading="lazy"
-      />
-    );
-  }
-
-  const varName = project.name
-    .toLowerCase()
-    .replace(/[^a-z0-9]+(.)/g, (_, c) => c.toUpperCase())
-    .replace(/^[^a-z]+/, '');
+  if (!project.repo && !project.demo) return null;
   return (
-    <div className="project-visual project-cover" data-variant={index % 3} aria-hidden="true">
-      <span className="cover-dots"><i /><i /><i /></span>
-      <pre className="cover-code">
-        <span className="kw">const</span> {varName || 'projet'} = {'{'}{'\n'}
-        {'  '}stack: [{project.stack.slice(0, 2).map((s, i) => (
-          <span key={s}>{i > 0 && ', '}<span className="str">'{s}'</span></span>
-        ))}],{'\n'}
-        {'}'};
-      </pre>
+    <div className="project-links">
+      {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">{t.projects.demo}</a>}
+      {project.repo && <a href={project.repo} target="_blank" rel="noreferrer">{t.projects.code}</a>}
     </div>
   );
 }
 
+// Les projets avec une capture (champ "image") sont mis en avant ; les autres vont dans « Aussi ».
 export default function Projects({ projects }) {
   const { t } = useLang();
+  const featured = projects.filter((p) => p.image);
+  const others = projects.filter((p) => !p.image);
+
   return (
-    <Section id="projects" title={t.nav.projects}>
-      <div className="grid">
-        {projects.map((p, i) => (
-          <article key={p.name} className="card project">
-            <ProjectVisual project={p} index={i} />
+    <Section id="projects" title={t.projects.title} kicker={t.projects.kicker}>
+      {featured.map((p, i) => (
+        <article key={p.name} className={i % 2 ? 'feature reverse' : 'feature'}>
+          <img src={p.image} alt={`${t.projects.preview} ${p.name}`} loading="lazy" />
+          <div className="feature-body">
+            <span className="kicker">{String(i + 1).padStart(2, '0')} · {p.context}</span>
             <h3>{p.name}</h3>
-            {p.context && <span className="period">{p.context}</span>}
             <p>{p.description}</p>
             {p.highlights?.length > 0 && (
               <ul className="bullets">
@@ -53,13 +35,24 @@ export default function Projects({ projects }) {
             <ul className="tags">
               {p.stack.map((s) => <li key={s}>{s}</li>)}
             </ul>
-            <div className="project-links">
-              {p.repo && <a href={p.repo} target="_blank" rel="noreferrer">{t.projects.code}</a>}
-              {p.demo && <a href={p.demo} target="_blank" rel="noreferrer">{t.projects.demo}</a>}
-            </div>
-          </article>
-        ))}
-      </div>
+            <Links project={p} />
+          </div>
+        </article>
+      ))}
+      {others.length > 0 && (
+        <div className="also">
+          <span className="kicker">{t.projects.more}</span>
+          <ul>
+            {others.map((p) => (
+              <li key={p.name}>
+                <strong>{p.name}</strong> — {p.description}{' '}
+                <span className="muted">({p.context})</span>
+                <Links project={p} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </Section>
   );
 }
