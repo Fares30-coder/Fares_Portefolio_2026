@@ -2,6 +2,23 @@
   "name": "Fares Haouari",
   "title": "Full Stack Developer · React / React Native / Node.js / Flutter",
   "tagline": "Software engineer with a Master's-level degree from Epitech, building robust, well-tested, user-focused web and mobile applications. Available for freelance contracts and full-time roles, remote or in the Lille area.",
+  "headline": {
+    "before": "I build apps that",
+    "highlight": "hold up",
+    "after": "."
+  },
+  "intro": "Full-stack developer with a Master's-level degree from Epitech. I build web and mobile apps with React, Node.js and Flutter, well tested and designed for the people who use them.",
+  "now": [
+    "Pigé, my quiz app, is getting ready for the App Store",
+    "Tatamap: jiu-jitsu in 3D, in development",
+    "Freelance web & mobile projects"
+  ],
+  "outside": {
+    "before": "The mat taught me to",
+    "highlight": "start over",
+    "after": ".",
+    "text": "Blue belt in judo, some MMA, district-level football. You fall, you get up, you redo the move until it's clean. I write code much the same way."
+  },
   "location": "Lille, France",
   "availability": "Available for freelance · Open to full-time roles",
   "email": "fares.haouari@epitech.eu",

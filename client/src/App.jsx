@@ -6,12 +6,12 @@ import profileFr from '../../server/data/profile.json';
 import profileEn from '../../server/data/profile.en.json';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
-import About from './components/About.jsx';
+import Now from './components/Now.jsx';
+import Parcours from './components/Parcours.jsx';
+import Outside from './components/Outside.jsx';
 import Services from './components/Services.jsx';
 import Skills from './components/Skills.jsx';
-import Experience from './components/Experience.jsx';
 import Projects from './components/Projects.jsx';
-import Education from './components/Education.jsx';
 import Contact from './components/Contact.jsx';
 
 export default function App() {
@@ -29,15 +29,20 @@ export default function App() {
       <Navbar name={profile.name} />
       <main>
         <Hero profile={profile} />
-        <About paragraphs={profile.about} interests={profile.interests} />
+        <Now items={profile.now} />
+        <Projects projects={profile.projects} />
         <Services services={profile.services} />
         <Skills skills={profile.skills} />
-        <Experience experiences={profile.experiences} />
-        <Projects projects={profile.projects} />
-        <Education education={profile.education} />
+        <Parcours experiences={profile.experiences} education={profile.education} />
+        <Outside outside={profile.outside} interests={profile.interests} />
         <Contact email={profile.email} phone={profile.phone} links={profile.links} />
       </main>
-      <footer className="footer">© {new Date().getFullYear()} {profile.name}</footer>
+      <footer className="wrap">
+        <div className="footer">
+          <span>© {new Date().getFullYear()} {profile.name} · {profile.location}</span>
+          <span>{STRINGS[lang].footer}</span>
+        </div>
+      </footer>
     </LangContext.Provider>
   );
 }
