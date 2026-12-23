@@ -177,6 +177,28 @@
       "image": "/projects/pige.jpg"
     },
     {
+      "name": "Mon Dashboard",
+      "context": "Projet personnel · 2026",
+      "description": "Application macOS qui réunit les revenus et les statistiques de mes projets dans une seule fenêtre. La capture montre des données de démonstration.",
+      "highlights": [
+        "Application native SwiftUI et Swift Charts, sans dépendance externe : vue d'ensemble, une page par projet, thèmes clair et sombre",
+        "Sept sources réunies en lecture seule : RevenueCat, AdMob, PostHog, Cloudflare, Supabase, Sentry et App Store",
+        "Connexion Google en OAuth2 avec PKCE, clés rangées dans le trousseau macOS ; un nouveau projet s'ajoute dans un simple fichier JSON"
+      ],
+      "stack": [
+        "Swift",
+        "SwiftUI",
+        "Swift Charts",
+        "OAuth2",
+        "API REST",
+        "GraphQL",
+        "SQL"
+      ],
+      "repo": "",
+      "demo": "",
+      "image": "/projects/mon-dashboard.jpg"
+    },
+    {
       "name": "AREA",
       "context": "Projet en équipe · Epitech Lille · 2023",
       "description": "Plateforme d'automatisation type IFTTT / Zapier interconnectant des services tiers (Google, GitHub, Gmail…).",

@@ -186,6 +186,28 @@
       "image": "/projects/pige.jpg"
     },
     {
+      "name": "Mon Dashboard",
+      "context": "Personal project · 2026",
+      "description": "macOS app that brings the revenue and statistics of all my projects into a single window. The screenshot shows demo data.",
+      "highlights": [
+        "Native SwiftUI and Swift Charts app with no external dependencies: overview, one page per project, light and dark themes",
+        "Seven read-only sources in one place: RevenueCat, AdMob, PostHog, Cloudflare, Supabase, Sentry and the App Store",
+        "Google sign-in with OAuth2 and PKCE, keys kept in the macOS Keychain; adding a project only takes a JSON entry"
+      ],
+      "stack": [
+        "Swift",
+        "SwiftUI",
+        "Swift Charts",
+        "OAuth2",
+        "REST API",
+        "GraphQL",
+        "SQL"
+      ],
+      "repo": "",
+      "demo": "",
+      "image": "/projects/mon-dashboard.jpg"
+    },
+    {
       "name": "AREA",
       "context": "Team project · Epitech Lille · 2023",
       "description": "IFTTT / Zapier-style automation platform connecting third-party services (Google, GitHub, Gmail…).",
