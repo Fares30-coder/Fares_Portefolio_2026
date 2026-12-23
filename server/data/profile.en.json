@@ -9,7 +9,7 @@
   },
   "intro": "Full-stack developer with a Master's-level degree from Epitech. I build web and mobile apps with React, Node.js and Flutter, well tested and designed for the people who use them.",
   "now": [
-    "Pigé, my quiz app, is getting ready for the App Store",
+    "Pigé, my quiz app, is live on the App Store",
     "Tatamap: jiu-jitsu in 3D, in development",
     "Freelance web & mobile projects"
   ],
@@ -164,7 +164,7 @@
     },
     {
       "name": "Pigé — General knowledge quiz",
-      "context": "Personal project · 2026 · In progress, before store release",
+      "context": "Personal project · 2026 · Live on the App Store, Android in testing",
       "description": "iOS and Android general knowledge quiz app in French, with a daily challenge, streaks and a weekly leaderboard.",
       "highlights": [
         "Flutter app (Riverpod): timed quizzes, XP and levels, daily streaks with freezes, daily goal and reminder",
@@ -181,9 +181,31 @@
         "RevenueCat",
         "Sentry"
       ],
-      "repo": "https://github.com/Fares30-coder/App_quiz",
-      "demo": "",
+      "repo": "",
+      "demo": "https://apps.apple.com/fr/app/pig%C3%A9/id6842261451",
       "image": "/projects/pige.jpg"
+    },
+    {
+      "name": "Mon Dashboard",
+      "context": "Personal project · 2026",
+      "description": "macOS app that brings the revenue and statistics of all my projects into a single window. The screenshot shows demo data.",
+      "highlights": [
+        "Native SwiftUI and Swift Charts app with no external dependencies: overview, one page per project, light and dark themes",
+        "Seven read-only sources in one place: RevenueCat, AdMob, PostHog, Cloudflare, Supabase, Sentry and the App Store",
+        "Google sign-in with OAuth2 and PKCE, keys kept in the macOS Keychain; adding a project only takes a JSON entry"
+      ],
+      "stack": [
+        "Swift",
+        "SwiftUI",
+        "Swift Charts",
+        "OAuth2",
+        "REST API",
+        "GraphQL",
+        "SQL"
+      ],
+      "repo": "",
+      "demo": "",
+      "image": "/projects/mon-dashboard.jpg"
     },
     {
       "name": "AREA",
