@@ -25,6 +25,7 @@ export const STRINGS = {
       more: 'Aussi',
       preview: 'Aperçu du projet',
       demo: 'Voir le site →',
+      store: "Voir sur l'App Store →",
       code: 'Code →',
     },
     services: {
@@ -71,6 +72,7 @@ export const STRINGS = {
       more: 'Also',
       preview: 'Preview of the project',
       demo: 'Visit the site →',
+      store: 'View on the App Store →',
       code: 'Code →',
     },
     services: {

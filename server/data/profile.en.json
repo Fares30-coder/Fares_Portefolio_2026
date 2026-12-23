@@ -9,7 +9,7 @@
   },
   "intro": "Full-stack developer with a Master's-level degree from Epitech. I build web and mobile apps with React, Node.js and Flutter, well tested and designed for the people who use them.",
   "now": [
-    "Pigé, my quiz app, is getting ready for the App Store",
+    "Pigé, my quiz app, is live on the App Store",
     "Tatamap: jiu-jitsu in 3D, in development",
     "Freelance web & mobile projects"
   ],
@@ -164,7 +164,7 @@
     },
     {
       "name": "Pigé — General knowledge quiz",
-      "context": "Personal project · 2026 · In progress, before store release",
+      "context": "Personal project · 2026 · Live on the App Store, Android in testing",
       "description": "iOS and Android general knowledge quiz app in French, with a daily challenge, streaks and a weekly leaderboard.",
       "highlights": [
         "Flutter app (Riverpod): timed quizzes, XP and levels, daily streaks with freezes, daily goal and reminder",
@@ -181,8 +181,8 @@
         "RevenueCat",
         "Sentry"
       ],
-      "repo": "https://github.com/Fares30-coder/App_quiz",
-      "demo": "",
+      "repo": "",
+      "demo": "https://apps.apple.com/fr/app/pig%C3%A9/id6842261451",
       "image": "/projects/pige.jpg"
     },
     {

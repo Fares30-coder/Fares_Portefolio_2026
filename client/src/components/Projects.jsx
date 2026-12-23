@@ -6,7 +6,7 @@ function Links({ project }) {
   if (!project.repo && !project.demo) return null;
   return (
     <div className="project-links">
-      {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">{t.projects.demo}</a>}
+      {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">{project.demo.includes('apps.apple.com') ? t.projects.store : t.projects.demo}</a>}
       {project.repo && <a href={project.repo} target="_blank" rel="noreferrer">{t.projects.code}</a>}
     </div>
   );
